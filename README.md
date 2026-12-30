@@ -17,6 +17,12 @@ An embedded systems project that drives a **16-Channel 5V Low-Level Trigger Rela
 ---
 
 
+
+https://github.com/user-attachments/assets/93adef45-c6fc-42a0-9049-ebf8200c30f3
+
+
+
+
 ## ✨ Features
 
 * **16 Independent Channels:** Controls up to 16 separate AC or DC loads simultaneously.
